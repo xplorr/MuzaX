@@ -53,8 +53,11 @@ Version History
 ---------------
 
 Version 1.01.00  (05/12/2026) prototype concept
+
 Version 1.12.00  (07/12/2026) alfa release
+
 Version 1.22.00  (09/12/2026) beta release
+
 Version 1.36.00  (14/12/2026) first release
 
 Download and Installation
