@@ -60,7 +60,7 @@ Download and Installation
 -------------------------
 
 Make sure sideloading apps is enabled in Android: Go to Settings → Security (or Privacy) and enable Install unknown apps for your browser/file manager.
-Download the MuzaX app package from https://bit.ly/muzax.
+Download the MuzaX app package from https://bit.ly/MuzaX.
 Unzip the package and install the MuzaX.apk file to your Android device.
 
 Support
