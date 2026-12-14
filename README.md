@@ -10,6 +10,8 @@ Pick a mood, press the power button and let it play, or join in: four joysticks 
 
 MuzaX is built on the Web Audio API and generates the music on your Android device. No account is required.
 
+![Application screenshot](images/screenshot-s.jpg)
+
 Features
 --------
 
