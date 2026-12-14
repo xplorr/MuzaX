@@ -1,4 +1,5 @@
 MuzaX Psychedelic Relaxing Ambient Music Generator for Android
+--------------------------------------------------------------
 
 Copyright © 2026 by XPloRR (xplorr@live.com)
 
