@@ -90,6 +90,7 @@ Quick Start Guide
 
 • Menu: Tap the hamburger menu (top left) for Settings and Info.
 
+
 Joysticks:
 
 • Chord: Left/right changes the chord inversion. Up adds richer notes (9th, then 7th); far right brings in a sus4 or borrowed chord.
@@ -101,6 +102,7 @@ Joysticks:
 • Arp: Left/right changes the octave. Up plays faster; push to the outer edge for extra repeats.
 
 • Expression & delay: Up/down also controls the brightness and delay of a voice when these are switched on.
+
 
 Settings:
 
