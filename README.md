@@ -16,20 +16,35 @@ Features
 --------
 
 • Generative Music: Chord progressions, bass lines, arpeggios and drum patterns are created on the fly in the selected key, scale, tempo (40 to 160 bpm) and time signature (4/4, 3/4, 5/4 or 6/8).
+
 • 56 Built-in Moods: From Calm Waters, Forest Rain and Deep Slumber to Night Drive and Techno Pulse. A mood sets the key, scale, tempo, instruments, nature sounds and drum pattern, and changes with a smooth crossfade.
+
 • Your Own Moods: Save your settings as a new mood, or delete it again. The built-in moods cannot be overwritten.
+
 • Six Voices: Chord, Lead, Bass, Arp, Drums and Nature, each with mute and level, auto-panning and random changes. Chord, Lead, Bass and Arp also have expression, delay and chorus.
+
 • 93 Instruments: Pads, pianos, plucks, bells, basses and world instruments such as koto, handpan, shakuhachi, didgeridoo, khoomei and crystal bowls.
+
 • Patterns: 28 bass patterns, 52 arpeggio patterns and 18 drum patterns.
+
 • Nature Sounds: Rain, wind, stream, waves, fire, birds, owl, crickets and thunder, freely mixed, each with its own volume.
+
 • Scales: Lydian, Ionian, Mixolydian, Dorian, Aeolian, Phrygian, Yo, Hirajoshi and In.
+
 • Four Joysticks: Play along on the pad. The joysticks spring back to the centre when released, and the rings light up with the notes.
+
 • Keyboard and MIDI: Play the lead with a MIDI keyboard (the mod wheel controls expression) or with the keys A to L. Notes are fitted to the current scale.
+
 • Random Modes: Let MuzaX change the mood and the instruments by itself at the intervals you choose, with optional key changes.
+
 • Binaural Beats: Optional Delta (2 Hz), Theta (6 Hz) or Alpha (10 Hz) beats. Use headphones.
+
 • Visualizer: MilkDrop visuals (Butterchurn) behind the joysticks, with adjustable opacity, blur, preset and preset interval.
+
 • Sound Settings: Reverb (room, studio, stage, hall, cathedral or plate), tuning A = 432, 440 or 444 Hz, sample rate and audio buffer size.
+
 • Themes: Dark, light or system theme, and 7 colour themes for the voices.
+
 • Automatic Saving: Your settings and moods are remembered for the next start.
 
 Version History
@@ -64,32 +79,51 @@ Quick Start Guide
 -----------------
 
 • Power: Press the power button (top right) to start or stop the music.
+
 • Mood: Choose a mood in the list at the top. The disk button saves or deletes your own moods.
+
 • Music: Adjust tempo and volume, and select key, scale and signature.
+
 • Voices: Tap the icons to switch mute, expression, delay, chorus, auto-pan and random on or off. The gear opens the voice options.
+
 • MIDI: Connect a MIDI keyboard and tap the MIDI button.
+
 • Menu: Tap the hamburger menu (top left) for Settings and Info.
 
 Joysticks:
 
 • Chord: Left/right changes the chord inversion. Up adds richer notes (9th, then 7th); far right brings in a sus4 or borrowed chord.
+
 • Lead: Touch to play. Left/right sets the pitch, up plays faster figures. Release to stop.
+
 • Bass: Left/right moves the bass note; far out, it walks into the next chord. Up and down change the bass pattern.
+
 • Arp: Left/right changes the octave. Up plays faster; push to the outer edge for extra repeats.
+
 • Expression & delay: Up/down also controls the brightness and delay of a voice when these are switched on.
 
 Settings:
 
 • Theme: Dark (default), light or system theme, and colour theme
+
 • Audio: Reverb, depth and type, binaural beats, tuning, audio buffer (normal and MIDI) and sample rate (default 32 kHz)
+
 • Auto-modulation: Automatic key changes (default off)
+
 • Joystick mode: Classic or Expressive (default). The joystick table describes Expressive mode
+
 • Random mood: Change the mood automatically (default on, every 180 s)
+
 • Instrument interval: How often voices with Random on change (default 60 s)
+
 • Mood crossfade: 1 to 10 s (default 4)
+
 • Arp build-up: Hold back the arpeggio for a few bars after a new mood (default on, 4 bars)
+
 • Rings: Light up with the notes, with adjustable fade-out time
+
 • Visualizer: On/off, opacity, blur, preset and preset interval (default 30 s)
+
 • Voice options: Instrument, note length, delay, chorus, pattern, arp speed and panning (gear icon)
 
 If you hear crackles or dropouts, increase the audio buffer, turn off the visualizer or reverb, or choose a lower sample rate.
